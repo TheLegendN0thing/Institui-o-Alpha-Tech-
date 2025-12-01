@@ -1,0 +1,183 @@
+<!DOCTYPE html> <!--Declara que este arquivo é HTML5 assim ajudando o navegador a interpretar corretamente. -->
+<html lang="pt-br"> <!-- Início do documento HTML'lang' e indica o idioma do documento. -->
+<head>
+    <meta charset="UTF-8"> <!-- Define a codificação de caracteres do UTF-8 para exibir corretamente acentos e quaisquer outros símbolos. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Faz o layout ser funcioanl em telas de dispositivos móveis. -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Indica que o IE deve usar o modo de renderização mais atual (corrigido para 'IE=edge'). -->
+    <meta name="keywords" content="empresa, escola, desenvolvimento de sistemas, inovação"> <!-- Palavras-chave para SEO (nem sempre usadas pelos buscadores modernos, mas informativas). -->
+    <meta name="description" content="instituição alpha tech"> <!-- Descrição do site (corrigido o nome da tag para 'description') — usada por buscadores e pré-visualizações. -->
+    <meta name="author" content="Jessyca, Aghata, João Gabriel, Larissa W, Emanoella e Filipe"> <!-- Autor/es do documento — informação meramente informativa. -->
+    <title>Instituição Alpha Tech</title> <!-- Texto que aparece na aba do navegador e nos favoritos. -->
+    <link rel="stylesheet" href="style.css"> <!-- Link para um arquivo CSS externo chamado style.css; se existir, ele será carregado. -->
+</head>
+
+<body>
+    <header class="header"> <!-- É o cabeçalho principal da página. -->
+    <div class="logo-container"> <!-- É o Container para agrupar a logo e o nome da marca. -->
+        <img src="Nossa logo original nova.jpeg" alt="Alpha Tech logo" class="logo"> <!-- Imagem da logo com texto alternativo (alt) usado quando a imagem não carrega ou por leitores de tela. -->
+    </div>
+
+    <nav class="menu"> <!-- É o elemento de navegação e agrupar links do menu principal. -->
+        <a href="Sobre nós.html" class="menu-item">Sobre nós</a> <!--É o Link para a página "Sobre nós". -->
+        <a href="Inovações e eventos.html" class="menu-item">Eventos e Inovações</a> <!--É o Link para "Eventos e Inovações". -->
+        <a href="Nosso contato.html" class="menu-item">Nosso contato</a> <!--É o Link para a página de contato. -->
+    </nav>
+    </header>
+
+    <main class="content-section"> <!-- É o conteúdo principal da página. -->
+        <div class="image-container"> <!--É o Container para a imagem principal.-->
+            <img src="nossa equipe.jpeg" alt="Foto da Equipe next code numa escadaria" class="main-image"> <!-- Imagem principal e o alt para descrever a foto. -->
+            
+        </div>
+    </main>
+
+    <footer class="footer"> <!-- Rodapé da página. -->
+        <p class="quote"> <!-- Parágrafo que contém uma nota da equipe. -->
+            O mundo não perdoa quem tentar alçar voos maiores. Mas nós somos o refúgio e desafio para estes de convicção forte e voraz sede de conhecimento. Neste mundo confuso e que corta os potenciais das grandes pessoas pela perdição, nós damos a direção para os caminhos que procuram, mas não as respostas, porque elas, há o indivíduo de procurar as suas próprias. 
+            <br> <!-- Quebra de linha para separar a assinatura da citação. -->
+            <strong>- Equipe Next Code</strong> <!-- strong destaca o texto. -->
+        </p>
+    </footer>
+
+</body>
+
+<style>
+/* ===== Define as modificações do Reset / box model ===== */
+* {
+    margin: 0; /* Responsável remover as margens padrão de todos os elementos. */
+    padding: 0; /* Responsável por remover o padding padrão. */
+    box-sizing: border-box; /* Faz com que o padding e o border entrem no cálculo da largura/altura. */
+}
+
+/* ===== Define os estilos gerais do body ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define o conjunto de fontes desejada. */
+    line-height: 1.6; /* Define a altura de linha para facilitar a leitura. */
+    background-color: #f4f4f4; /* Define que a cor de fundo de toda a página será clafra. */
+}
+
+/* ===== Define as modificações no cabeçalho ===== */
+.header {
+    background-color: #A67C00; /* Define a cor de fundo do cabeçalho. */
+    color: white; /* Define a cor do texto no cabeçalho. */
+    padding: 15px 5%; /* Define o espaçamento interno vertical e horizontal. */
+    display: flex; /* Usa uma flexbox para alinhar os itens de forma horizontal. */
+    align-items: center; /* Alinha verticalmente os itens ao centro. */
+    justify-content: space-between; /* Faz um espaçamento na logo e no menu nas extremidades. */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /*Faz Sombra sutil logo abaixo do cabeçalho. */
+}
+
+/* Permite a modificação do container da logo */
+.logo-container {
+    display: flex; /* Faz uma flexbox para a logo e texto juntos. */
+    align-items: center; /* Centraliza verticalmente os itens dentro do container. */
+}
+
+/* Permite a modificação de parte da imagem da logo */
+.logo {
+    width: 60px; /* Define a largura da imagem da logo. */
+    height: 60px; /* Define a altura da logo. */
+    border-radius: 50%; /* Arredonda uma imagem quadrada. */
+    margin-right: 15px; /* Determina o espaço entre a logo e o texto. */
+}
+
+/* Caso a logo seja apenas texto (h2 dentro de .logo-container) */
+.logo-container h2 {
+    font-size: 1.5em; /* Altera o tamanho do texto da marca. */
+    font-weight: bold; /* Faz um negrito. */
+    color: #FFD700; /* Define a cor do container. */
+}
+
+/* ===== Permite modificações no menu de navegação ===== */
+.menu {
+    display: flex; /* Exibe os links em linha. */
+    gap: 30px; /* Controla o espaçamento fixo entre os itens do menu. */
+}
+
+.menu-item {
+    text-decoration: none; /* Remove o sublinhado padrão dos links. */
+    color: white; /* Define a cor do texto dos links no menu. */
+    font-weight: 600; /* Deixa os textos com peso médio/forte. */
+    padding: 8px 15px; /* Define o espaçamento interno dos links para área clicável maior. */
+    border: 2px solid transparent; /* Borda inicialmente transparente, usada para animação no hover. */
+    transition: all 0.3s ease; /* FAz uma transição suave para efeitos visuais. */
+}
+
+.menu-item:hover {
+    color: #ffd900; /* Define a cor do texto ao passar o mouse. */
+    border-color: #FFD700; /* Faz a borda dourada aparecer no hover. */
+    border-radius: 5px; /* Cantos arredondados quando o hover ocorre. */
+}
+
+/* ===== Permite modiificações na seção principal (Main) ===== */
+.content-section {
+    padding: 40px 5%; /* Define o espaçamento interno da seção principal. */
+    display: flex; /* Faz uma flexbox para centralizar horizontalmente o conteúdo. */
+    justify-content: center; /* Faz uma centralização horzontal a .image-container. */
+    min-height: calc(100vh - 200px); /* Garante que o footer será empurrado para baixo em telas pequenas. */
+}
+
+
+/* Container que define alguns elementos da imagem*/
+.image-container {
+    width: 100%; /* Define a largura */
+    max-width: 900px; /* Define a largura máxima. */
+    border: 5px solid #A67C00; /* Cria uma borda ao redor da imagem. */
+    padding: 10px; /* Faz um espaçamento interno entre borda e imagem. */
+    background-color: white; /* Fundo branco dentro do container. */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Cria uma Sombra. */
+}
+
+/* Imagem principal */
+.main-image {
+    width: 100%; /* Faz a imagem ocupar toda a largura do container. */
+    height: auto; /* Não deforma a proporção original da imagem. */
+    display: block; /* Remove espaço em linha que imagens inline podem causar. */
+}
+
+/* ===== Rodapé ===== */
+.footer {
+    background-color: #333; /* Faz um fundo escuro para o rodapé. */
+    color: #ccc; /* Define a cor do texto do rodapé. */
+    padding: 30px 5%; /* Cria um espaçamento interno. */
+    text-align: center; /* Centraliza tudo oque tiver no footer. */
+}
+
+/* Define o estilo para o texto do footer */
+.quote {
+    max-width: 800px; /* Define a largura máxima para melhorar leitura. */
+    margin: 0 auto; /* Centraliza o parágrado de forma horizontal. */
+    font-style: italic; /* Deixa o texto em itálico. */
+    font-size: 0.95em; /* Define o tamanho de fonte. */
+    color: #eee; /* Define a cor do texto. */
+}
+
+/* Define o estilo do strong*/
+.quote strong { 
+    display: block; /* Faz com que a assinatura ocupe uma linha própria. */
+    margin-top: 10px; /* Espaço acima da assinatura. */
+    font-style: normal; /* Retira o itálico apenas da assinatura. */
+    font-size: 1.1em; /* Tamanho ligeiramente maior para destaque. */
+    color: #ffaa00; /* Cor da assinatura (dourado/alaranjado). */
+}
+
+/* ===== Ajusta a responsividade para telas menores ===== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; /* Empilha items do header verticalmente em telas estreitas. */
+        text-align: center; /* Define a centralização textos e itens empilhados. */
+        padding: 15px 10px; /* Ajusta o padding para espaços menores. */
+    }
+
+    .menu {
+        margin-top: 15px; /* Espaço entre o cabeçalho e o menu quando empilhados. */
+        gap: 15px; /* Menor espaçamento entre itens do menu em telas pequenas. */
+    }
+    
+    .logo-container {
+        justify-content: center; /* Centraliza a logo do site na horizontal. */
+    }
+}
+</style>
+
+</html>
